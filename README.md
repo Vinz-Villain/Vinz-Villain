@@ -27,7 +27,6 @@
       badge" alt="Followers" />
     </div>
 
-    ---
 
     ### ⚡ About Me
 
@@ -36,7 +35,6 @@
     - 💡 Open to **collaboration & open-source projects**
     - ⚡ Fun fact: **Turning coffee into code** ☕🔥
 
-    ---
 
     ### 🛠️ Tech Stack & Tools
 
@@ -49,7 +47,6 @@
     > *Kamu bisa tambah/hapus ikon di atas sesuai skill kamu (misal: `flutter`, `dart`, `java`, `docker`,
     `tailwind`, dll).*
 
-    ---
 
     ### 🔥 GitHub Stats
 
@@ -70,7 +67,6 @@
       alt="GitHub Streak" />
     </div>
 
-    ---
 
     ### 🌐 Connect With Me
 
@@ -95,7 +91,6 @@
       </a>
     </div>
 
-    ---
 
     <!-- Footer Menyala -->
     <div align="center">
